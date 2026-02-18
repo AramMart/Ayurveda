@@ -1,0 +1,105 @@
+#about {
+  box-sizing: border-box;
+
+  .about-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .about-box {
+    width: 720px;
+    height: 525px;
+    border-radius: 0;
+    opacity: 1;
+    transform: rotate(0deg);
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 80px 40px 40px 40px;
+    box-sizing: border-box;
+    background-color: transparent;
+  }
+  .about-box-inner {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  .about-title {
+    width: 640px;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 160%;
+    letter-spacing: 0.25px;
+    margin: 0;
+    color: #9A7C52;
+  }
+
+
+  .about-desc {
+    width: 640px;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 50px 0 0 0;
+    color: #5C5C5C;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .about-media {
+    flex: 1;
+   width: 720px;
+   height: 525px;
+    background-image: url("/assets/images/candle.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+}
+
+
+
+
+#about-lower {
+  .about-lower-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .about-lower-media {
+    flex: 1;
+    min-width: 720px;
+    width: 720px;
+    height: 525px;
+    background-image: url("/assets/images/flower.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .about-lower-box {
+    width: 720px;
+    height: 525px;
+    border-radius: 0;
+    opacity: 1;
+    transform: rotate(0deg);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 80px 40px 40px 40px;
+    box-sizing: border-box;
+    background-color: transparent;
+    flex-direction: column;
+
+    .about-lower-desc {
+      font-weight: 400;
+      font-size: 22px;
+      color: #5C5C5C;
+      width: 638px;
+    }
+  }
+}
+
+

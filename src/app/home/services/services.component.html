@@ -1,0 +1,82 @@
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="slider-container">
+      <div class="service-cards" [@slideAnimation]="activeIndex">
+        <div
+          class="service-card"
+          *ngFor="let service of visibleServices; let i = index; trackBy: trackByImage"
+          [class.active]="i === 1"
+          [class.side]="i !== 1"
+          [class.left]="i === 0"
+          [class.right]="i === 2"
+        >
+          <div class="image-wrapper">
+            <img 
+              [src]="service.image" 
+              [alt]="'Service image ' + service.image" 
+              [loading]="i === 1 ? 'eager' : 'lazy'"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-info-section">
+      <div class="service-info-header">
+        <button 
+          class="nav-button nav-button-left" 
+          (click)="prev()"
+          [disabled]="isTransitioning || services.length === 0"
+          aria-label="Previous slide"
+          type="button"
+        >
+          <img src="assets/icons/services_left.svg" alt="Left Arrow" />
+        </button>
+        
+        <div class="service-info-content">
+          <div class="service-price" *ngIf="getActiveService().price">{{ getActiveService().price }}</div>
+          <h3 class="service-title">{{ getActiveService().titleKey | translate }}</h3>
+        </div>
+
+        <button 
+          class="nav-button nav-button-right" 
+          (click)="next()"
+          [disabled]="isTransitioning || services.length === 0"
+          aria-label="Next slide"
+          type="button"
+        >
+          <img src="assets/icons/services_right.svg" alt="Right Arrow" />
+        </button>
+      </div>
+      <div class="service-description-wrapper">
+        <p class="service-short-description" [class.expanded]="isDescriptionExpanded">
+          <span *ngIf="!isDescriptionExpanded">{{ getActiveService().shortDescriptionKey | translate }}</span>
+          <span *ngIf="isDescriptionExpanded" [innerHTML]="(getActiveService().fullDescriptionKey | translate)"></span>
+        </p>
+        <button 
+          class="read-more-btn" 
+          (click)="toggleExpand()"
+          type="button"
+        >
+          <span *ngIf="!isDescriptionExpanded">{{ 'SERVICES.SLIDER.READ_MORE' | translate }}</span>
+          <span *ngIf="isDescriptionExpanded">{{ 'SERVICES.SLIDER.READ_LESS' | translate }}</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="slider-indicators" *ngIf="services.length > 0">
+      <span 
+        *ngFor="let service of services; let i = index; trackBy: trackByImage"
+        class="indicator"
+        [class.active]="i === activeIndex"
+        (click)="goToSlide(i)"
+        [attr.aria-label]="'Go to slide ' + (i + 1)"
+        role="button"
+        tabindex="0"
+        (keydown.enter)="goToSlide(i)"
+        (keydown.space)="goToSlide(i); $event.preventDefault()"
+      ></span>
+    </div>
+
+  </div>
+</section>

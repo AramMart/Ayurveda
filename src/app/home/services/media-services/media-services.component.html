@@ -1,0 +1,72 @@
+<div id="media_services">
+
+  <div class="media_services_title">
+    <span class="section-title">
+      {{ 'SERVICES.TITLE' | translate | uppercase }}
+    </span>
+  </div>
+
+  <div class="media_specialists_title_bottom">
+    <div class="icon-box" (click)="prev()" [class.disabled]="isTransitioning">
+      <img src="assets/icons/employees_left.svg" alt="left arrow" />
+    </div>
+    <div class="icon-box" (click)="next()" [class.disabled]="isTransitioning">
+      <img src="assets/icons/employees_right.svg" alt="right arrow" />
+    </div>
+  </div>
+
+  <div class="media_services_info">
+    <span>{{ 'SERVICES.DESCRIPTION_LONG' | translate }}</span>
+  </div>
+
+  <!-- CARDS -->
+  <div
+    class="service-cards"
+    (touchstart)="onTouchStart($event)"
+    (touchmove)="onTouchMove($event)"
+    (touchend)="onTouchEnd()"
+     >
+    <div
+      class="service-card"
+      *ngFor="let service of visibleServices; let i = index"
+      (click)="i === 0 ? prev() : i === 2 ? next() : null"
+      [class.active]="i === 1"
+      [class.side]="i !== 1"
+    >
+      <img
+        [src]="service.image"
+        [alt]="service.titleKey | translate"
+        draggable="false"
+      />
+    </div>
+  </div>
+
+  <!-- TEXT -->
+  <div class="media_services_texts">
+    <div class="media_services_texts_header">
+      <div class="service-price" *ngIf="getActiveService().price">
+        {{ getActiveService().price }}
+      </div>
+      <div class="media_services_texts_title">
+        <span>{{ getActiveService().titleKey | translate }}</span>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="media_services_texts_text" [class.expanded]="isDescriptionExpanded">
+      <span *ngIf="!isDescriptionExpanded">{{ getActiveService().shortDescriptionKey | translate }}</span>
+      <span *ngIf="isDescriptionExpanded" [innerHTML]="getActiveService().fullDescriptionKey | translate"></span>
+    </div>
+
+    <button
+      class="read-more-btn"
+      (click)="toggleExpand()"
+      type="button"
+    >
+      <span *ngIf="!isDescriptionExpanded">{{ 'SERVICES.SLIDER.READ_MORE' | translate }}</span>
+      <span *ngIf="isDescriptionExpanded">{{ 'SERVICES.SLIDER.READ_LESS' | translate }}</span>
+    </button>
+  </div>
+
+</div>

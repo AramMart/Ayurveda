@@ -1,0 +1,34 @@
+#media_about {
+  max-width: 768px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 0 16px;
+  .media_about_title > span {
+    font-weight: 500;
+    font-size: 30px;
+    color: rgba(129, 91, 39, 1);
+  }
+  .candle {
+    width: calc(100% - 32px);
+    height: 392px;
+    background-image: url("/assets/images/candle.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .text > .about-desc {
+    width: calc(100% - 32px);
+    font-weight: 400;
+    font-size: 16px;
+    color:rgba(154, 124, 82, 1);
+  }
+  .flower {
+    width: calc(100% - 32px);
+    height: 392px;
+    background-image: url("/assets/images/flower.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+}

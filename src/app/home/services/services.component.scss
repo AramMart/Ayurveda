@@ -1,0 +1,315 @@
+.services-section {
+  padding: 100px 0;
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 50% 50%, rgba(179, 147, 111, 0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+  }
+
+  .slider-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    position: relative;
+    padding: 40px 0;
+    min-height: auto;
+  }
+
+  .service-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    perspective: 1200px;
+    flex: 1;
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    min-height: 450px; // Немного увеличили высоту контейнера для запаса при трансформациях
+
+    .service-card {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      overflow: hidden; // Скрываем лишнее
+      border-radius: 16px; // Более мягкие углы
+      background: transparent; // Убираем белый фон карточки
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      will-change: transform, opacity;
+      backface-visibility: hidden;
+      transform-style: preserve-3d;
+      contain: layout style paint;
+      pointer-events: none;
+      box-shadow: none; // Убираем тень с контейнера, если она создает края
+
+      .image-wrapper {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        // ИЗМЕНЕНО: Шире и ниже (было 500x380)
+        width: 600px; 
+        height: 340px; 
+        border-radius: 16px;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12); // Тень теперь на самой картинке
+        transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+                    filter 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                    opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover; // Картинка заполняет все пространство без полей
+          object-position: center;
+          display: block;
+          transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+                      filter 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                      opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+          will-change: transform, filter, opacity;
+        }
+      }
+
+      &.active {
+        z-index: 10;
+        pointer-events: auto;
+        transform: translate(-50%, -50%) translateY(0) scale(1) rotateY(0deg);
+        opacity: 1;
+        transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                    opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+        .image-wrapper {
+          transform: scale(1);
+          filter: brightness(1) blur(0);
+          box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2); // Усиленная тень активной карты
+
+          img {
+            filter: brightness(1) blur(0);
+            transform: scale(1);
+            opacity: 1;
+          }
+        }
+
+        &:hover {
+          transform: translate(-50%, -50%) translateY(-8px) scale(1.02) rotateY(2deg);
+          .image-wrapper {
+            box-shadow: 0 24px 70px rgba(0, 0, 0, 0.25);
+          }
+        }
+      }
+
+      &.side {
+        opacity: 0.6;
+        z-index: 1;
+        cursor: pointer;
+        pointer-events: auto;
+
+        .image-wrapper {
+          // ИЗМЕНЕНО: Пропорционально для боковых
+          width: 400px;
+          height: 280px;
+          transform: scale(0.9);
+          filter: brightness(0.7) blur(2px);
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+
+          img {
+            filter: brightness(0.8) blur(1px);
+            opacity: 0.8;
+          }
+        }
+
+        &:hover {
+          opacity: 0.85;
+          .image-wrapper {
+            filter: brightness(0.9) blur(0.5px);
+            transform: scale(0.92);
+          }
+        }
+      }
+
+      &.left {
+        transform: translate(-50%, -50%) translateX(-320px) translateY(20px) scale(0.85) rotateY(-8deg);
+      }
+
+      &.right {
+        transform: translate(-50%, -50%) translateX(320px) translateY(20px) scale(0.85) rotateY(8deg);
+      }
+    }
+  }
+
+  // --- Секция информации и кнопки (без изменений, кроме адаптива) ---
+
+  .service-info-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px 0;
+
+    .service-info-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 20px;
+      position: relative;
+
+      .nav-button {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        border: 2px solid rgba(221, 217, 208, 0.6);
+        background: #ffffff;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        position: relative;
+        overflow: hidden;
+        flex-shrink: 0;
+
+        &::before {
+          content: '';
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          width: 0;
+          height: 0;
+          border-radius: 50%;
+          background: rgba(179, 147, 111, 0.1);
+          transform: translate(-50%, -50%);
+          transition: width 0.4s ease, height 0.4s ease;
+        }
+
+        img {
+          width: 24px;
+          height: 24px;
+          filter: brightness(0) saturate(100%) invert(42%) sepia(15%) saturate(800%) hue-rotate(15deg) brightness(95%) contrast(85%);
+          position: relative;
+          z-index: 1;
+        }
+
+        &:hover:not(:disabled) {
+          transform: scale(1.1);
+          border-color: rgba(179, 147, 111, 0.8);
+          &::before { width: 100%; height: 100%; }
+        }
+        &:disabled { opacity: 0.3; cursor: not-allowed; }
+      }
+
+      .service-info-content {
+        text-align: center;
+        flex: 1;
+        .service-price { 
+          font-size: 26px; 
+          font-weight: 700; 
+          color: #b3936f; 
+          margin-bottom: 8px;
+          text-align: center;
+        }
+        .service-title { 
+          font-size: 22px; 
+          font-weight: 600; 
+          color: #2c2c2c; 
+          margin: 0;
+          text-align: center;
+        }
+      }
+    }
+
+    .service-description-wrapper {
+      text-align: center;
+      .service-short-description {
+        font-size: 15px;
+        line-height: 1.6;
+        color: #555;
+        margin-bottom: 20px;
+        text-align: center;
+        
+        span {
+          display: block;
+          text-align: center;
+        }
+        
+        &.expanded { 
+          text-align: center;
+          
+          span {
+            text-align: center;
+            white-space: pre-line;
+          }
+        }
+      }
+      .read-more-btn {
+        background: transparent;
+        border: 1px solid #b3936f;
+        color: #b3936f;
+        padding: 10px 28px;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s;
+        &:hover { background: #b3936f; color: #fff; transform: translateY(-2px); }
+      }
+    }
+  }
+
+  .slider-indicators {
+    margin-top: 40px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    .indicator {
+      width: 10px; height: 10px; border-radius: 50%; background: #ddd9d0; cursor: pointer; border: none; transition: 0.3s;
+      &.active { width: 30px; border-radius: 5px; background: #b3936f; }
+    }
+  }
+
+  // --- Адаптивность ---
+
+  @media (max-width: 1200px) {
+    .service-cards {
+      min-height: 400px;
+      .service-card {
+        &.active .image-wrapper { width: 500px; height: 300px; }
+        &.side .image-wrapper { width: 320px; height: 220px; }
+        &.left { transform: translate(-50%, -50%) translateX(-250px) scale(0.85); }
+        &.right { transform: translate(-50%, -50%) translateX(250px) scale(0.85); }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 50px 0;
+    .service-cards {
+      min-height: 320px;
+      .service-card {
+        &.active .image-wrapper { width: 90vw; height: 250px; }
+        &.side { display: none; }
+        &.left, &.right { transform: translate(-50%, -50%) scale(1); }
+      }
+    }
+    .service-info-header .nav-button {
+      position: absolute;
+      top: -150px; // Сдвигаем кнопки на уровень картинки для мобилок
+      &.nav-button-left { left: 0; }
+      &.nav-button-right { right: 0; }
+    }
+  }
+}

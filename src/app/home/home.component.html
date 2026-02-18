@@ -1,0 +1,26 @@
+
+@if (!isMobileView) {
+  <app-header></app-header>
+  <app-about></app-about>
+  <app-services></app-services>
+  <app-specialists></app-specialists>
+  <router-outlet></router-outlet>
+  <app-footer></app-footer>
+} @else {
+  <div id="media_cotainer">
+    <app-media-header></app-media-header>
+    <section id="about">
+      <app-media-about></app-media-about>
+    </section>
+    <section id="services">
+      <app-media-services></app-media-services>
+    </section>
+    <section id="specialist">
+      <app-media-specialists></app-media-specialists>
+    </section>
+    <section id="footer">
+      <app-media-footer></app-media-footer>
+    </section>
+  </div>
+}
+

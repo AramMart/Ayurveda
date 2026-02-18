@@ -1,0 +1,44 @@
+<div class="gap">
+  <app-header
+    [fromHomePage]="false"
+    [minimal]="true"
+    [icons]="{
+      globe: 'assets/icons/map_glob.svg',
+      arrow: 'assets/icons/map_vector.svg',
+      arrowClosed: 'assets/icons/map_vector_closed.svg'
+    }"
+  ></app-header>
+
+  <div id="map">
+    <div class="left">
+      <div class="map_left_top_text">
+        <span>{{ 'MAP.TITLE' | translate }}</span>
+      </div>
+
+      <div class="map_left_bottom_text">
+        <span>{{ 'MAP.DESCRIPTION' | translate }}</span>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="map_right_addres">
+        <img src="assets/icons/footer_addres.svg" />
+        <span>{{ 'FOOTER.ADDRESS.LOCATION' | translate }}</span>
+      </div>
+
+      <div class="map_right_addres">
+        <img src="assets/icons/footer_phone.svg" />
+        <span>{{ 'FOOTER.ADDRESS.PHONE' | translate }}</span>
+      </div>
+
+      <div class="map_right_addres">
+        <img src="assets/icons/time.svg" />
+        <span>{{ 'MAP.WORKING_HOURS' | translate }}</span>
+      </div>
+    </div>
+  </div>
+
+  <app-yandex-map></app-yandex-map>
+</div>
+
+<app-footer></app-footer>

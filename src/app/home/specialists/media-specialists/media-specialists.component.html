@@ -1,0 +1,43 @@
+<div id="media_specialists">
+
+  <div class="media_specialists_title">
+    <div class="media_specialists_title_top">
+      <span>{{ 'TRUST.TITLE' | translate }}</span>
+    </div>
+
+    <div class="media_specialists_title_bottom">
+      <div class="icon-box" (click)="prev()" [class.disabled]="isTransitioning || currentIndex === 0">
+        <img src="assets/icons/employees_left.svg" alt="left arrow" />
+      </div>
+      <div class="icon-box" (click)="next()" [class.disabled]="isTransitioning || currentIndex >= specialists.length - 1">
+        <img src="assets/icons/employees_right.svg" alt="right arrow" />
+      </div>
+    </div>
+  </div>
+
+  <div class="media_specialists_content" *ngIf="specialists[currentIndex] as sp" [@fadeIn]>
+
+    <div class="image">
+      <img [src]="sp.img" [alt]="sp.name | translate" />
+    </div>
+     <div class='parent_title'>
+       <div class="name">{{ sp.name | translate }}</div>
+       <div class="title">{{ sp.title | translate }}</div>
+     </div>
+    <div class="line"></div>
+    <div class="desc">{{ sp.description | translate }}</div>
+    <div class="parent_img">
+      <a
+        class="social"
+        *ngFor="let s of sp.social"
+        [href]="socialLinks[s.type]"
+        target="_blank"
+        rel="noopener"
+      >
+        <img [src]="s.img" [alt]="s.alt" />
+      </a>
+    </div>
+
+</div>
+
+  </div>

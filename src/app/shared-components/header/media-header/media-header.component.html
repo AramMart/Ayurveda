@@ -1,0 +1,79 @@
+<div id="media_header">
+  <div class="media_header_top">
+    <div class="media_header_menu">
+      <img class="img_logo" src="assets/logo/logo.png" (click)="goBack()">
+      <img
+        class="img_menu"
+        src="assets/icons/menu_burger.svg"
+        (click)="toggleMenu()"
+      >
+    </div>
+  </div>
+
+  <div class="media_header_bottom" *ngIf="fromHomePage">
+    <video
+      #headerVideo
+      class="header-background-video"
+      loop
+      muted
+      playsinline
+    >
+      <source src="assets/videos/background_video2.mp4" type="video/mp4">
+    </video>
+    <div class="center_content">
+      <div class="center_content_text">
+<!--        <span>{{ 'HERO.TITLE' | translate }}</span>-->
+      </div>
+      <div  (click)="goToVisit()" class="center_content_batton">
+        <button>{{ 'HERO.BUTTON' | translate }}</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="mobile_menu_overlay" *ngIf="isMenuOpen">
+  <div class="overlay_inner_wrapper">
+  <div class="overlay_top">
+    <img src="assets/logo/logo.png" class="overlay_logo">
+
+    <img
+      class="overlay_close"
+      src="assets/icons/menu_closed.svg"
+      (click)="toggleMenu()"
+    >
+  </div>
+    <div class="overlay_items">
+      <div class="item" (click)="navigateToSection('about')">
+        {{ 'MENU.ABOUT' | translate }}
+      </div>
+      <div class="line"></div>
+
+      <div class="item" (click)="navigateToSection('services')">
+        {{ 'MENU.SERVICES' | translate }}
+      </div>
+      <div class="line"></div>
+
+      <div class="item" (click)="navigateToSection('specialist')">
+        {{ 'MENU.REVIEWS' | translate }}
+      </div>
+      <div class="line"></div>
+
+      <div class="item" (click)="navigateToSection('footer')">
+        {{ 'MENU.CONTACT' | translate }}
+      </div>
+      <div class="line"></div>
+    </div>
+
+  </div>
+  <div class="overlay_langs">
+    <div class="lang-item" (click)="changeLang('hy')" [class.active]="currentLang === 'hy'">
+      <img src="assets/icons/hy_flag.svg">
+    </div>
+    <div class="lang-item" (click)="changeLang('en')" [class.active]="currentLang === 'en'">
+      <img src="assets/icons/en_flag.svg">
+    </div>
+    <div class="lang-item" (click)="changeLang('ru')" [class.active]="currentLang === 'ru'">
+      <img src="assets/icons/ru_flag.svg">
+    </div>
+  </div>
+</div>

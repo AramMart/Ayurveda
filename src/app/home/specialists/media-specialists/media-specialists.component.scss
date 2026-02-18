@@ -1,0 +1,125 @@
+#media_specialists {
+  max-width: 768px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 0 16px;
+
+  .media_specialists_title {
+    width: calc(100% - 32px);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .media_specialists_title_top span {
+    font-size: 30px;
+    font-weight: 500;
+    color: rgba(129, 91, 39, 1);
+  }
+
+  .media_specialists_title_bottom {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 24px;
+
+    .icon-box {
+      cursor: pointer;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+
+      &.disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+        pointer-events: none;
+      }
+
+      img {
+        width: 32px;
+        height: 32px;
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      &:hover:not(.disabled) {
+        transform: scale(1.1);
+
+        img {
+          transform: scale(1.05);
+        }
+      }
+
+      &:active:not(.disabled) {
+        transform: scale(0.95);
+      }
+    }
+  }
+
+  .media_specialists_content {
+    width: calc(100% - 32px);
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 40px 0;
+    border-bottom: 1px solid rgba(221, 217, 208, 1);
+    border-top: 1px solid rgba(221, 217, 208, 1);
+    will-change: transform, opacity;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+    .image img {
+      width: 120px;
+      height: auto;
+    }
+    .parent_title {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .name {
+      font-size: 16px;
+      font-weight: 500;
+      text-align: center;
+      color: rgba(129, 91, 39, 1);
+    }
+    .title {
+      font-size: 14px;
+      font-weight: 400;
+      text-align: center;
+      color: rgba(154, 124, 82, 1);
+    }
+    .line {
+      width: 225px;
+      height: 1px;
+      background: rgba(221, 217, 208, 1);
+    }
+    .desc {
+      font-size: 16px;
+      font-weight: 500;
+      text-align: center;
+      color: rgba(129, 91, 39, 1);
+      padding: 0 8px;
+
+    }
+    .parent_img {
+      display: flex;
+      gap: 16px;
+    }
+    .social {
+      width: 32px;
+      height:32px;
+      background-color: rgba(129, 91, 39, 1);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      img {
+        width: 16px;
+        height: 16px;
+        cursor: pointer;
+      }
+    }
+  }
+}

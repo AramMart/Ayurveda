@@ -1,0 +1,167 @@
+{
+  "LOGO": { "NAME": "Ayurveda" },
+  "MENU": { "ABOUT": "About", "SERVICES": "Services", "REVIEWS": "Specialists", "CONTACT": "Contact Us" },
+  "HERO": { "TITLE": "ANCIENT WISDOM FOR MODERN MEDICINE", "BUTTON": "Book a Consultation" },
+  "ABOUT": {
+    "TITLE": "About Us",
+    "DESCRIPTION": "Discover the complete healing, balance, and ancient wisdom of Ayurveda. Ayurveda is a journey towards harmony of body, mind, and spirit."
+  },
+  "ABOUT_LOWER": {
+    "DESCRIPTION": "Ayurveda is a traditional system of medicine originating in India for thousands of years. 5000 years ago. It focuses on natural healing, individualized health, and preventive care. Understanding your unique constitution, Ayurveda offers techniques to balance your doshas, boost immunity, improve digestion, and enhance overall vitality."
+  },
+  "SERVICES": {
+    "TITLE": "Our Services",
+    "DESCRIPTION": "Explore the health and beauty services we provide for you.",
+    "DESCRIPTION_LONG": "Discover authentic Ayurvedic procedures offered by us.",
+    "READ_MORE": "Read More",
+    "READ_LESS": "Close",
+    "CARDS": {
+      "CARD1": {
+        "TITLE": "Panchakarma Therapy",
+        "DESCRIPTION": "Experience authentic Ayurvedic Panchakarma therapy to restore balance and promote complete well-being."
+      },
+      "CARD2": {
+        "TITLE": "Ayurvedic Massage",
+        "DESCRIPTION": "Relaxing massages to reduce tension and restore energy."
+      },
+      "CARD3": {
+        "TITLE": "Yoga & Meditation",
+        "DESCRIPTION": "Classes and meditations to harmonize body and mind."
+      }
+    },
+    "SLIDER": {
+      "READ_MORE": "Read More",
+      "READ_LESS": "Close",
+      "SERVICE1": {
+        "TITLE": "SHIRODHARA",
+        "SHORT_DESCRIPTION": "Shirodhara is a unique Ayurvedic procedure that deeply relaxes the body and mind.",
+        "FULL_DESCRIPTION": "Shirodhara is a unique Ayurvedic procedure that deeply relaxes the body and mind.\nAt the beginning of the procedure, the entire body is massaged with special oils, after which warm oil gently flows onto the forehead, relieving tension, nourishing the skin and hair, and relaxing facial muscles. The nervous system is stimulated, hormones are released, the body feels lightness and the mind becomes clear. The Shirodhara session immerses you in a meditative state, freeing you from stress and everyday worries. This is a moment of deep harmony when the mind is cleansed and calmed.\n\nHealth Benefits:\nRelaxation, harmony, elimination of anxiety and insomnia.\n• Discovery of new sensations, clarity of mind, improvement of memory and vision.\nStrengthening of hair roots, relaxation of facial muscles, smoothing of wrinkles.\n• Improvement of thyroid, brain and nervous system function.\n• Reduction of headaches, general rejuvenating effect."
+      },
+      "SERVICE2": {
+        "TITLE": "KATI BASTI",
+        "SHORT_DESCRIPTION": "Kati Basti is a traditional Ayurvedic procedure for the back or lower back. It can be used for local treatment of back and lower back pain.",
+        "FULL_DESCRIPTION": "Kati Basti is a traditional Ayurvedic procedure for the back or lower back. It can be used for local treatment of back and lower back pain.\nTo improve the health of the sacral area as well as the entire body.\n\nHealth Benefits:\nRelieves pain in the back and neck areas\nImproves blood circulation in the lower back area.\nNourishes and strengthens bones, connective tissues, ligaments, nerves, and lower back muscles.\nImproves the function of lower back joints. Positively affects lumbar spondylosis, acute and chronic pain, osteoporosis,\nradiculitis and lower back problems.\nHelps with problems related to potency, pelvic organs, constipation and dysfunction.\n• Removes anxiety, fears, headaches, nervous tension."
+      },
+      "SERVICE3": {
+        "TITLE": "GRIVA VASTI",
+        "SHORT_DESCRIPTION": "Griva Vasti is an Ayurvedic procedure that helps with various problems in the cervical spine area.",
+        "FULL_DESCRIPTION": "Griva Vasti is an Ayurvedic procedure that helps with various problems in the cervical spine area.\n\nHealth Benefits:\nRelief of head and neck pain. Relief of cervical spondylosis.\nRelief of osteochondrosis:\n• Correction of consequences of prolonged sitting in front of a computer:\n• Correction of neck stiffness.\nRelief of intervertebral hernias: Weakening of periodically occurring \"compression\" sensations.\nRelief of head and neck swelling:\n\"Griva Vasti\" helps relieve pain sensations, as well as promotes deep blood cleansing, strengthening and toning of the muscles and connective tissues of the upper back."
+      },
+      "SERVICE4": {
+        "TITLE": "JANUBASTI",
+        "SHORT_DESCRIPTION": "Janubasti - prolonged exposure of warm medicinal oil helps with knee-related problems.",
+        "FULL_DESCRIPTION": "Janubasti - prolonged exposure of warm medicinal oil helps with knee-related\nproblems:\n\nHealth Benefits:\n• Removes knee pain.\n• Improves joint mobility: Strengthens joints and tissues. Removes inflammation and swelling:\n• Has a relaxing effect."
+      },
+      "SERVICE5": {
+        "TITLE": "CHAKRAVASTI",
+        "SHORT_DESCRIPTION": "Chakravasti - this vasti in the navel area improves digestion, soothes the stomach and is recommended for various stomach disorders.",
+        "FULL_DESCRIPTION": "Chakravasti - this vasti in the navel area improves digestion, soothes the\nstomach and is recommended for various stomach disorders related to stress:\n\nHealth Benefits:\nImprovement of blood circulation and organ function.\nRelief of muscle tension.\nStrengthening immunity.\nIncreased energy.\nReduction of stress and anxiety: Improvement of mood and self-esteem:\nDevelopment of inner peace:\nRevealing creative potential: Harmonization of inner state."
+      },
+      "SERVICE6": {
+        "TITLE": "YAKRIVASTI",
+        "SHORT_DESCRIPTION": "Yakrivasti - applied to the liver area and helps with liver diseases and metabolic disorders.",
+        "FULL_DESCRIPTION": "Yakrivasti - applied to the liver area and helps with liver diseases and metabolic\ndisorders, for example, elevated liver\nindicators, cholesterol and triglycerides, as well as\ndiabetes:\n\nHealth Benefits:\n•\n•\nCleansing and helps remove toxins and promotes healthy liver function:\nImproved digestion: regulates\nmetabolism and gastrointestinal function.\nReduction of inflammation: useful for hepatitis,\nfatty hepatosis and other liver diseases:\nBile balancing: regulates bile production and outflow, prevents gallstone diseases. Relief of pain and spasms: reduces liver and abdominal discomfort:\nBody rejuvenation: promotes liver cell regeneration, improves metabolism.\nImproved skin health: liver cleansing\npromotes skin healing and clarity.\n• Stress reduction: the effect of healing oil\nsoothes the body and mind, improves emotional state."
+      },
+      "SERVICE7": {
+        "TITLE": "SOUND THERAPY WITH BOWLS",
+        "SHORT_DESCRIPTION": "Sound therapy with bowls: Singing bowls create gentle vibrations that penetrate deep into the tissues.",
+        "FULL_DESCRIPTION": "Sound therapy with bowls\nSinging bowls create gentle vibrations that penetrate deep into tissues, relax muscles, improve blood circulation and internal organ function:\nReduces tension in areas where conventional methods are less effective. Sound therapy deeply relaxes, relieves stress and disturbing thoughts.\n\nHealth Benefits:\n• Deep relaxation of body and mind:\nElimination of muscle tension and spasms: Improved blood and lymph circulation: Normalization of intestinal and internal organ function:\nImproved sleep, mood and general well-being:\nTherapy with singing bowls restores inner harmony, returns a feeling of lightness and energy. It is not just rest, but complete restoration for body and mind."
+      },
+      "SERVICE8": {
+        "TITLE": "MARMATHERAPY",
+        "SHORT_DESCRIPTION": "Marmatherapy. This is one of the most important therapeutic principles of Ayurveda, aimed at restoring a person's physical, energetic and mental state.",
+        "FULL_DESCRIPTION": "Marmatherapy. This is one of the most important therapeutic principles of Ayurveda, aimed at restoring and balancing a person's physical, energetic and mental state. The basis of this method is the impact on special energy centers of the body - marmas:\n\nHealth Benefits:\n•\n•\nElimination of local pressure and pain sensations.\nInvigoration and increased energy:\nImproved function of cardiovascular, immune, nervous\nsystems:\nStrengthening of the musculoskeletal system:\nStimulation of cellulite and obesity treatment:\nRestoration of sexual function and treatment of sexual disorders:\n•\nElimination of stress and fatigue, normalization of sleep:\nIncreased performance and life tone:\n• Helps relieve compression of the sciatic nerve."
+      },
+      "SERVICE9": {
+        "TITLE": "ABHYANGA",
+        "SHORT_DESCRIPTION": "ABHYANGA Work is done not only with muscles or joints, but with energy flow and vital active points.",
+        "FULL_DESCRIPTION": "ABHYANGA Work is done not only with muscles or joints, but with energy flow and vital active points.\n\nABHYANGA, performed by a specialist, helps:\nRemove stress.\nRestore mental balance:\nImprove the function of blood vessels and lymphatic\nnodes.\nGet rid of insomnia, headaches,\ncholesterol:\nRegulate pressure:\nCorrect the spine and joints:\nHelps rejuvenate the entire body."
+      },
+      "SERVICE10": {
+        "TITLE": "UDHVARTAN",
+        "SHORT_DESCRIPTION": "Udhvartan is an ancient Ayurvedic technique designed for skin care, weight loss and anti-cellulite therapy.",
+        "FULL_DESCRIPTION": "Udhvartan is an ancient Ayurvedic technique designed for skin care, weight loss and anti-cellulite therapy.\nThe skin becomes smooth, shiny and velvety:\n1\nDuration: 1 hour, and it gives the best results with a 2-week course:\n\nHealth Benefits.\n•\n•\n•\nDeep cleansing and rejuvenation: herbal\npowders cleanse the blood, remove toxins at the cellular level, open pores, remove dead skin cells, making it shiny and delicate:\nHelps with arthritis:\nDetoxification: removes harmful\nbacteria and substances from the body:\nImproves blood circulation:\nIncreased muscle elasticity: joints and\nmuscles become softer and more flexible:\nRelief of stress and tension:\nReduces weight and cellulite."
+      },
+      "SERVICE11": {
+        "TITLE": "PADABHYANGA",
+        "SHORT_DESCRIPTION": "Padabhyanga is a well-known foot massage with healing oils that helps reduce stress and relax the body.",
+        "FULL_DESCRIPTION": "Padabhyanga is a well-known foot massage with healing oils that helps reduce stress and relax the body and consciousness: It has a beneficial effect on the entire body through the marma points located on the feet. The procedure includes point and reflex foot massage:\n\nHealth Benefits.\n•\nStabilizes energy balance. Improves the function of cardiovascular, immune, nervous systems and musculoskeletal system.\nStimulates blood flow in veins, having a positive effect in the initial stages of varicose veins:\nHas a healing and relaxing effect on problematic areas of the body."
+      },
+      "SERVICE12": {
+        "TITLE": "KIZHIN",
+        "SHORT_DESCRIPTION": "Kizhin is a healing massage with hot herbal bags. During the massage, the entire body is generously covered with hot healing oil.",
+        "FULL_DESCRIPTION": "Kizhin is a healing massage with hot herbal bags. During the massage, the entire body is generously covered with hot healing oil: Before the procedure, the necessary herbs are heated in oil, absorbing its healing properties: Then the herbs are wrapped in cloth bags, with which a special massage is performed.\n\nKizhin massage effect.\n•\nThe action helps relax the body's muscles, relieving muscle and bone pain.\nBody cleansing from toxins:\nStrengthening of the nervous system:\n•\nStrengthening of muscle tissue:\nHealing of bone tissue and joints:\nElimination of symptoms of arthrosis, radiculitis and myalgia.\nStrengthens muscle and bone tissue, helps with arthritis, joint and spinal pain spasms: Positive results are noticeable both in age-related problems and in received injuries."
+      },
+      "SERVICE13": {
+        "TITLE": "NAVARA KIZHIN",
+        "SHORT_DESCRIPTION": "Navara Kizhin is an ancient Ayurvedic procedure in which hot herbal bags filled with healing rice of the \"navara\" variety are used.",
+        "FULL_DESCRIPTION": "Navara Kizhin is an ancient Ayurvedic procedure in which hot herbal bags filled with healing rice of the \"navara\" variety are used: The rice is cooked in a mixture of milk and herbs. The bags are used on the body with light tapping or pressing movements to nourish the skin, strengthen muscles and restore strength:\n\nUseful Effects\n•\nDeep nourishment of skin and tissues\nStrengthening of muscles, joints and bones Relaxation of the nervous system\nImproved blood and lymph circulation General body restoration and rejuvenation\nimprovement in arthritis, muscle and nerve pain\nStimulation of metabolism and immune system"
+      },
+      "SERVICE14": {
+        "TITLE": "LYMPHODRENAGE MASSAGE AND GUA SHA MASSAGE",
+        "SHORT_DESCRIPTION": "This massage is performed with special discs made from black buffalo horns.",
+        "FULL_DESCRIPTION": "This massage is performed with special\ndiscs made from black buffalo\nhorns.\n\nHealth Benefits.\n• Cleanses the body and lymph from toxins and\n•\nwaste.\nReduces swelling\nRegulates blood circulation:\nIncreases immunity:\n• Opens the body's energy pathways:\n•\nRelieves fatigue:\nIncreases muscle tone:\nSaturates tissues with oxygen."
+      },
+      "SERVICE15": {
+        "TITLE": "STONE MASSAGE",
+        "SHORT_DESCRIPTION": "Stone therapy (stone massage): This is a relaxing and restorative procedure using heated smooth volcanic stones.",
+        "FULL_DESCRIPTION": "Stone therapy (stone massage)\nThis is a relaxing and restorative procedure using heated smooth volcanic stones: The stones are placed on the body's energy points or used for direct massage to relieve deep tension and improve blood circulation:\n\nBenefits:\nImproved blood circulation and lymphatic flow\nRelief of muscle tension and pain\nReduction of stress and anxiety\nRestoration of energy balance\nReduction of insomnia and physical fatigue\nImproved skin condition due to thermal stimulation\nMetabolism activation"
+      },
+      "SERVICE16": {
+        "TITLE": "THAI MASSAGE",
+        "SHORT_DESCRIPTION": "Thai massage is an ancient healing practice that combines elements of yoga, pressure and passive stretches.",
+        "FULL_DESCRIPTION": "Thai massage is an ancient healing practice that combines elements of yoga, pressure and passive stretches. It is performed on the floor with clothing, without the use of oils. The masseur performs deep compressions, stretches and twists, restoring the body's energy balance.\n\nUseful Effects:\n• Improved joint mobility and flexibility Relief of muscle tension and fatigue\n•\n• Activation of blood circulation and lymphatic flow\nBalancing of the nervous system\nEnergy restoration and stress reduction\n• Increased general tone\n• Improved sleep and emotional state"
+      },
+      "SERVICE17": {
+        "TITLE": "BAMBOO MASSAGE",
+        "SHORT_DESCRIPTION": "Bamboo massage is a technique in which special bamboo sticks of different sizes are used.",
+        "FULL_DESCRIPTION": "Bamboo massage is a technique in which special bamboo sticks of different sizes are used. The specialist rolls and lightly taps them on the body, activating energy points, improving blood circulation and deep processing of muscles.\n\nUseful Effects:\nRelieves muscle tension and fatigue\nImproves lymphatic and blood circulation\nActivates metabolism\nHelps fight cellulite and excess weight\n• Increases skin elasticity\nEnergetically charges the body Promotes deep rest and restoration"
+      },
+      "SERVICE18": {
+        "TITLE": "LOMI-LOMI",
+        "SHORT_DESCRIPTION": "LOMI-LOMI is a traditional Hawaiian massage that combines gentle, wave-like movements of the forearms.",
+        "FULL_DESCRIPTION": "LOMI-LOMI is a traditional Hawaiian massage that combines gentle, wave-like movements of the forearms, rhythmic pressure and deep relaxation: It affects not only the physical, but also the energetic level:\n\nUseful Effects:\n• Improved blood and lymphatic circulation Relief of muscle tension and stress\n• Stabilizes mental state\nHelps recover from physical and mental fatigue\nActivates the body's internal resources Improves sleep quality and increases general tone"
+      }
+    }
+  },
+  "TRUST": {
+    "TITLE": "TRUST OUR SPECIALISTS",
+    "SPECIALISTS": {
+      "SPECIALIST1": {
+        "NAME": "Ani Harutyunyan",
+        "TITLE": "Massage Specialist",
+        "DESCRIPTION": "Relaxing and rejuvenating massages to reduce tension and restore energy."
+      },
+      "SPECIALIST2": {
+        "NAME": "Lusine Karapetyan",
+        "TITLE": "Aromatherapy Specialist",
+        "DESCRIPTION": "Massages with natural essential oils for complete body and mind relaxation."
+      },
+      "SPECIALIST3": {
+        "NAME": "Zaruhi Petrosyan",
+        "TITLE": "Sound Therapy Specialist",
+        "DESCRIPTION": "Relaxing deep-impact massages to restore energy balance."
+      },
+      "SPECIALIST4": {
+        "NAME": "Tina",
+        "TITLE": "Ayurvedic Therapist",
+        "DESCRIPTION": "Relaxing and rejuvenating massages to reduce tension and restore energy."
+      }
+    }
+  },
+  "FOOTER": {
+    "CONTACT_US": {
+      "TITLE":  "CONTACT US"
+    },
+    "LOGO": "Ayurveda",
+    "DESCRIPTION": "Discover Ayurveda and transform your life through natural healing and a healthy lifestyle.",
+    "ADDRESS": { "LOCATION": "Yerevan, Sero Khanzadyan 103", "MAP": "Open Map", "PHONE": "+(374) 33 14-44-46", "EMAIL": "ayurveda.gmail.com" },
+    "COPYRIGHT": "Copyright c 2023, All Rights reserved"
+  },
+  "MAP": {
+    "TITLE": "Map",
+    "DESCRIPTION": "Find us on the map and visit our center",
+    "WORKING_HOURS": "Mon–Fri 09:05–17:00  Sat 09:30–14:30"
+  }
+
+}

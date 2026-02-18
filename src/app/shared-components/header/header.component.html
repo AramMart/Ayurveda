@@ -1,0 +1,73 @@
+<div id="header"
+  [class.simple]="!fromHomePage"
+>
+  <video
+    *ngIf="fromHomePage && !minimal"
+    #headerVideo
+    class="header-background-video"
+    loop
+    muted
+    preload="auto"
+  >
+    <source src="assets/videos/background_video2.mp4" type="video/mp4">
+  </video>
+  <div id="nav_bar">
+    <div id="logo_name" (click)="goHome()">
+      <img src="../../../assets/logo/logo.png">
+      <span>{{ 'LOGO.NAME' | translate }}</span>
+    </div>
+
+    <div id="right_menu"  >
+      <div class="right_menu" *ngIf="!minimal">
+     <span class="right_menu_item" (click)="scrollTo('about')">
+      {{ 'MENU.ABOUT' | translate }}
+</span>
+
+      <span class="right_menu_item" (click)="scrollTo('services')">
+  {{ 'MENU.SERVICES' | translate }}
+</span>
+
+      <span class="right_menu_item" (click)="scrollTo('reviews')">
+  {{ 'MENU.REVIEWS' | translate }}
+</span>
+
+      <span class="right_menu_item" (click)="scrollTo('contact')">
+  {{ 'MENU.CONTACT' | translate }}
+</span>
+      </div>
+
+
+      <div class="icons" (click)="toggleLangMenu()">
+        <img [src]="icons.globe">
+
+        <img
+          [src]="showLangs ? icons.arrowClosed : icons.arrow"
+          class="vector-icon"
+        >
+      </div>
+
+      <div class="lang-menu" [class.show]="showLangs">
+        <div class="lang-item" (click)="changeLang('hy')">
+          <img src="../../../assets/icons/hy_flag.svg">
+          <span>Հայերեն</span>
+        </div>
+        <div class="lang-item" (click)="changeLang('en')">
+          <img src="../../../assets/icons/en_flag.svg">
+          <span>English</span>
+        </div>
+        <div class="lang-item" (click)="changeLang('ru')">
+          <img src="../../../assets/icons/ru_flag.svg">
+          <span>Русский</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!--  TODO texty jnjenq menak video cuyc tanq-->
+  <div id="hero_content" *ngIf="fromHomePage && !minimal">
+    <h1>{{ 'HERO.TITLE' | translate }}</h1>
+    <button  (click)="goToVisit()">{{ 'HERO.BUTTON' | translate }}</button>
+<!--    TODO avelacnel erkrod button text "Գնել Նվեր քարտ" , stex bacenq popup u mejy cuyc tanq nver qartery iranc informacianerov handerdz-->
+
+  </div>
+</div>

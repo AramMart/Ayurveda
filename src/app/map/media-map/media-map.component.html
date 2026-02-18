@@ -1,0 +1,35 @@
+<div id="media_map">
+  <div id="media_map_top">
+    <app-media-header
+      [fromHomePage]="false"
+    ></app-media-header>
+    <div class="title">
+      <div class="title_top">
+        <span>{{ 'MAP.TITLE' | translate }}</span>
+      </div>
+      <div class="title_bottom">
+        <span>{{ 'MAP.DESCRIPTION' | translate }}</span>
+      </div>
+    </div>
+    <div class="info">
+      <div class="map_addres">
+        <img src="assets/icons/footer_addres.svg" />
+        <span>{{ 'FOOTER.ADDRESS.LOCATION' | translate }}</span>
+      </div>
+
+      <div class="map_addres">
+        <img src="assets/icons/footer_phone.svg" />
+        <span>{{ 'FOOTER.ADDRESS.PHONE' | translate }}</span>
+      </div>
+
+      <div class="map_addres">
+        <img src="assets/icons/time.svg" />
+        <span>{{ 'MAP.WORKING_HOURS' | translate }}</span>
+      </div>
+    </div>
+    <div class="map_component">
+      <app-yandex-map></app-yandex-map>
+    </div>
+  </div>
+  <app-media-footer></app-media-footer>
+</div>

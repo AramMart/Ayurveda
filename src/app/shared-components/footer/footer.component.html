@@ -1,0 +1,65 @@
+<section class="section_footer" >
+  <div class="footer_image"></div>
+  <div class="footer_info" id="contact">
+    <div class="footer_info_img">
+       <span [style.font-size]="contactUsFontSize">
+    {{ 'FOOTER.CONTACT_US.TITLE' | translate }}
+  </span>
+    </div>
+<!--    TODO descriptiony jnjenq u logoi texty mi toxov anenq -->
+    <div class="footer_info_addres">
+      <div class="footer_info_addres_left">
+        <img src="../../../assets/logo/logo.png" class="footer_logo">
+        <div class="footer_texts">
+          <span class="footer_logo_text">{{ 'FOOTER.LOGO' | translate }}</span>
+          <span class="footer_description_text">{{ 'FOOTER.DESCRIPTION' | translate }}</span>
+        </div>
+      </div>
+      <div class="footer_info_addres_right">
+        <div class="footer_info_addres_right_location">
+          <img src="../../../assets/icons/footer_addres.svg">
+          <span [routerLink]="['/map']">{{ 'FOOTER.ADDRESS.LOCATION' | translate }}</span>
+        </div>
+        <div class="footer_info_addres_right_location">
+          <img src="../../../assets/icons/footer_map.svg">
+          <span [routerLink]="['/map']">{{ 'FOOTER.ADDRESS.MAP' | translate }}</span>
+        </div>
+        <div class="footer_info_addres_right_location">
+          <img src="../../../assets/icons/footer_phone.svg">
+          <a [href]="'tel:' + ('FOOTER.ADDRESS.PHONE_NUMBER' | translate)">
+            <span>{{ 'FOOTER.ADDRESS.PHONE' | translate }}</span>
+          </a>
+        </div>
+        <div class="footer_info_addres_right_location">
+          <img src="../../../assets/icons/footer_mail.svg">
+          <span>{{ 'FOOTER.ADDRESS.EMAIL' | translate }}</span>
+        </div>
+      </div>
+    </div>
+    <div class="line"></div>
+    <div class="footer_last_info">
+      <div class="footer_last_info_left">
+        <span>{{ 'FOOTER.COPYRIGHT' | translate }}</span>
+      </div>
+      <div class="footer_last_info_right">
+        <a
+          class="footer_last_info_right_img"
+          [href]="socialLinks.facebook"
+          target="_blank"
+          rel="noopener"
+        >
+          <img src="../../../assets/icons/facebook.svg" alt="Facebook" />
+        </a>
+
+        <a
+          class="footer_last_info_right_img"
+          [href]="socialLinks.instagram"
+          target="_blank"
+          rel="noopener"
+        >
+          <img src="../../../assets/icons/instagram.svg" alt="Instagram" />
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

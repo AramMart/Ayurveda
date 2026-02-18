@@ -1,0 +1,207 @@
+#media_services {
+  max-width: 768px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 0 16px;
+
+  .media_services_title {
+    width: calc(100% - 32px);
+    text-align: center;
+
+    > span {
+      font-size: 30px;
+      font-weight: 500;
+      color: rgba(129, 91, 39, 1);
+    }
+  }
+
+  .media_specialists_title_bottom {
+    width: calc(100% - 32px);
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 24px;
+
+    .icon-box {
+      cursor: pointer;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+
+      &.disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        pointer-events: none;
+      }
+
+      img {
+        width: 32px;
+        height: 32px;
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      &:hover:not(.disabled) {
+        transform: scale(1.1);
+
+        img {
+          transform: scale(1.05);
+        }
+      }
+
+      &:active:not(.disabled) {
+        transform: scale(0.95);
+      }
+    }
+  }
+
+  .media_services_info {
+    text-align: center;
+    width: calc(100% - 32px);
+
+    > span {
+      font-size: 14px;
+      font-weight: 400;
+      color: rgba(154, 124, 82, 1);
+    }
+  }
+
+  .service-cards {
+    width: calc(100% - 32px);
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 16px;
+    height: 238px;
+
+    .service-card {
+      overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: transform, opacity, filter;
+      backface-visibility: hidden;
+      transform: translateZ(0);
+
+      &.active {
+        width: 384px;
+        height: 183px;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          filter: brightness(1) blur(0);
+          transform: scale(1);
+          transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+          will-change: transform, filter;
+        }
+      }
+
+      &.side {
+        width: 204px;
+        height: 103px;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          filter: brightness(0.6) blur(2px);
+          transform: scale(0.92);
+          transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+          will-change: transform, filter;
+        }
+      }
+    }
+  }
+
+  .media_services_texts {
+    width: calc(100% - 32px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    min-height: 131px;
+
+    .media_services_texts_header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+
+      .service-price {
+        font-size: 20px;
+        font-weight: 700;
+        color: rgba(179, 147, 111, 1);
+        margin: 0;
+      }
+
+      .media_services_texts_title span {
+        font-size: 18px;
+        font-weight: 500;
+        color: rgba(129, 91, 39, 1);
+        text-align: center;
+      }
+    }
+
+    .line {
+      width: 100%;
+      height: 1px;
+      background: rgba(221, 217, 208, 1);
+    }
+
+    .media_services_texts_text {
+      font-size: 14px;
+      font-weight: 400;
+      color: rgba(154, 124, 82, 1);
+      line-height: 1.5;
+      text-align: center;
+      width: 100%;
+
+      &.expanded {
+        text-align: center;
+        white-space: pre-line;
+      }
+
+      span {
+        display: block;
+      }
+    }
+
+    .read-more-btn {
+      background: transparent;
+      border: 1px solid rgba(179, 147, 111, 1);
+      color: rgba(179, 147, 111, 1);
+      padding: 8px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      margin-top: 4px;
+
+      &:hover {
+        background: rgba(179, 147, 111, 1);
+        color: #fff;
+        transform: translateY(-2px);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+    }
+  }
+}
+#media_services {
+
+  .service-cards {
+    touch-action: pan-y; // թույլ է տալիս հորիզոնական swipe, չի խանգարում scroll-ին
+    user-select: none;
+  }
+
+  .service-card img {
+    pointer-events: none; // որ swipe-ը չկոտրվի նկարի վրա
+    -webkit-user-drag: none;
+  }
+
+}

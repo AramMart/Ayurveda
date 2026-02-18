@@ -1,0 +1,56 @@
+<section class="trust-section" id="reviews">
+  <div class="trust-container">
+
+    <div class="trust-top">
+      <div class="trust-text">{{ 'TRUST.TITLE' | translate }}</div>
+
+      <div class="trust-icons">
+        <div class="icon-box" (click)="prev()" [class.disabled]="isTransitioning || currentIndex === 0">
+          <img src="assets/icons/employees_left.svg" alt="left arrow" />
+        </div>
+        <div class="icon-box" (click)="next()" [class.disabled]="isTransitioning || currentIndex + 3 >= specialists.length">
+          <img src="assets/icons/employees_right.svg" alt="right arrow" />
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-section">
+      <div
+        class="card"
+        *ngFor="let specialist of visibleSpecialists; let i = index"
+        [@slideIn]
+      >
+        <div class="side-line left-line" ></div>
+
+        <div class="card-img">
+          <img [src]="specialist.img" [alt]="specialist.name | translate" />
+        </div>
+
+        <div class="card-info">
+          <div class="card-name">{{ specialist.name | translate }}</div>
+          <div class="card-title">{{ specialist.title | translate }}</div>
+        </div>
+
+        <div class="card-divider"></div>
+
+        <div class="card-text">{{ specialist.description | translate }}</div>
+
+        <div class="social-links">
+          <a
+            class="social-icon"
+            *ngFor="let icon of specialist.social"
+            [href]="socialLinks[icon.type]"
+            target="_blank"
+            rel="noopener"
+          >
+            <img [src]="icon.img" [alt]="icon.alt" />
+          </a>
+        </div>
+
+
+        <div class="side-line right-line" ></div>
+      </div>
+    </div>
+
+  </div>
+</section>
